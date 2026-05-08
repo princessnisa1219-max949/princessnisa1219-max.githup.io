@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sweet Scoops</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  font-family:'Poppins', sans-serif;
+  background:linear-gradient(#f4a6c6,#fff0f5);
+  color:#b06c6c;
+}
+
+/* NAVBAR */
+nav{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:15px;
+  background:#e56076;
+}
+.logo img{
+  width: 300px;
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:40px;
+}
+
+/* PRODUK */
+.products{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:20px;
+  padding:20px;
+}
+
+.card{
+  background:white;
+  border-radius:15px;
+  padding:10px;
+  text-align:center;
+  cursor:pointer;
+  transition:0.3s;
+}
+.card:hover{transform:scale(1.05);}
+
+.card img{
+  width:100%;
+  height:150px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+/* POPUP */
+.popup{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.5);
+  justify-content:center;
+  align-items:center;
+}
+
+.popup-content{
+  background:white;
+  padding:20px;
+  border-radius:15px;
+  text-align:center;
+  animation:zoom 0.3s;
+}
+
+@keyframes zoom{
+  from{transform:scale(0.7);}
+  to{transform:scale(1);}
+}
+
+/* BUTTON */
+.btn{
+  padding:8px 12px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+}
+.btn-pink{background:#ff69b4;color:white;}
+.btn-green{background:#25D366;color:white;}
+
+/* TESTIMONI */
+.testi{
+  text-align:center;
+  padding:30px;
+}
+
+/* FLOAT WA */
+.wa{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25D366;
+  color:white;
+  padding:15px;
+  border-radius:50%;
+  text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo img">
+<img src="c:\Users\Safa Azzahra\Downloads\download (1).png">
+</div>
+</nav>
+
+<section class="hero">
+<h1>Sweet Scoops 🍨</h1>
+<p>Ice Cream manis, dingin, dan bikin happy!</p>
+</section>
+
+<section class="products">
+
+<!-- 20 PRODUK ESKRIM -->
+<div class="card" onclick="openPop('Vanilla')"><img src="c:\Users\Safa Azzahra\Pictures\Camera Roll\WhatsApp Image 2026-04-09 at 12.59.49 (2).jpeg"><h3>Vanilla</h3></div>
+<div class="card" onclick="openPop('Chocolate')"><img src="c:\Users\Safa Azzahra\Pictures\Camera Roll\WhatsApp Image 2026-04-09 at 12.59.49.jpeg"><h3>Chocolate</h3></div>
+<div class="card" onclick="openPop('Strawberry')"><img src="c:\Users\Safa Azzahra\Pictures\Camera Roll\WhatsApp Image 2026-04-09 at 12.59.49 (1).jpeg"><h3>Strawberry</h3></div>
+<div class="card" onclick="openPop('Matcha')"><img src="c:\Users\Safa Azzahra\Downloads\WhatsApp Image 2026-04-30 at 09.23.51.jpeg"><h3>Matcha</h3></div>
+<div class="card" onclick="openPop('Mango')"><img src="c:\Users\Safa Azzahra\Pictures\Camera Roll\WhatsApp Image 2026-04-30 at 09.22.02.jpeg"><h3>Mango</h3></div>
+
+<div class="card" onclick="openPop('Blueberry')"><img src="c:\Users\Safa Azzahra\Pictures\Camera Roll\WhatsApp Image 2026-04-30 at 09.22.01 (1).jpeg"><h3>Blueberry</h3></div>
+<div class="card" onclick="openPop('Taro')"><img src="c:\Users\Safa Azzahra\Pictures\Camera Roll\WhatsApp Image 2026-04-30 at 09.22.00.jpeg"><h3>Taro</h3></div>
+<div class="card" onclick="openPop('Caramel')"><img src="c:\Users\Safa Azzahra\Pictures\Camera Roll\WhatsApp Image 2026-04-30 at 09.22.02 (1).jpeg"><h3>Caramel</h3></div>
+<div class="card" onclick="openPop('Cookies Cream')"><img src="c:\Users\Safa Azzahra\Pictures\Camera Roll\WhatsApp Image 2026-04-30 at 09.22.01.jpeg"><h3>Cookies</h3></div>
+<div class="card" onclick="openpop(Banana)"><img src="c:\Users\Safa Azzahra\Pictures\Camera Roll\WhatsApp Image 2026-05-04 at 15.31.37.jpeg" alt="Banana"></div>
+
+<div class="card" onclick="openPop('Avocado')"><img src="c:\Users\Safa Azzahra\Pictures\Camera Roll\WhatsApp Image 2026-05-04 at 15.31.59.jpeg"><h3>Avocado</h3></div>
+<div class="card" onclick="openPop('Coffee')"><img src="c:\Users\Safa Azzahra\Downloads\WhatsApp Image 2026-04-30 at 09.22.01.jpeg"><h3>Coffee</h3></div>
+<div class="card" onclick="openPop('Durian')"><img src="c:\Users\Safa Azzahra\Pictures\Camera Roll\WhatsApp Image 2026-04-30 at 09.22.00 (1).jpeg"><h3>Durian</h3></div>
+<div class="card" onclick="openPop('Pistachio')"><img src="c:\Users\Safa Azzahra\Pictures\Camera Roll\WhatsApp Image 2026-04-30 at 09.22.02 (2).jpeg"><h3>Pistachio</h3></div>
+<div class="card" onclick="openPop('Mint')"><img src="c:\Users\Safa Azzahra\Pictures\Camera Roll\WhatsApp Image 2026-05-04 at 15.32.16.jpeg"><h3>Mint</h3></div>
+
+<div class="card" onclick="openPop('Red Velvet')"><img src="c:\Users\Safa Azzahra\Pictures\Camera Roll\WhatsApp Image 2026-05-04 at 15.32.32.jpeg"><h3>Red Velvet</h3></div>
+<div class="card" onclick="openPop('Cheese')"><img src="c:\Users\Safa Azzahra\Pictures\Camera Roll\WhatsApp Image 2026-05-04 at 15.32.44.jpeg"><h3>Cheese</h3></div>
+<div class="card" onclick="openPop('Lychee')"><img src="c:\Users\Safa Azzahra\Pictures\Camera Roll\WhatsApp Image 2026-05-04 at 15.33.01.jpeg"><h3>Lychee</h3></div>
+<div class="card" onclick="openPop('Orange')"><img src="c:\Users\Safa Azzahra\Pictures\Camera Roll\WhatsApp Image 2026-05-04 at 15.33.15.jpeg"><h3>Orange</h3></div>
+<div class="card" onclick="openPop('Grape')"><img src="c:\Users\Safa Azzahra\Pictures\Camera Roll\WhatsApp Image 2026-05-04 at 15.33.27.jpeg"><h3>Grape</h3></div>
+
+</section>
+
+<!-- POPUP -->
+<div class="popup" id="popup">
+<div class="popup-content">
+<h3 id="nama"></h3>
+<p>Harga: Rp15.000</p>
+<p>Stok: Max 50</p>
+
+<button class="btn btn-pink" onclick="minus()">-</button>
+<span id="qty">1</span>
+<button class="btn btn-pink" onclick="plus()">+</button>
+
+<br><br>
+
+<button class="btn btn-green" onclick="order()">Pesan via WhatsApp</button>
+<br><br>
+<button onclick="closePop()">Tutup</button>
+</div>
+</div>
+
+<section class="testi">
+<h2>Testimoni 💖</h2>
+<p>⭐ Yakin gamau beli ice cream di sini?</p>
+<p>⭐ Makan ice cream di siang bolong bikin happy!🤩</p>
+
+
+
+<p>📍 Alamat jl.Durian Tanggul Wetan RT 002 RW 008</p>
+</section>
+
+<a href="https://wa.me/6281334045133" class="wa">💬</a>
+
+<script>
+let jumlah=1;
+let namaProduk="";
+
+function openPop(nama){
+  namaProduk=nama;
+  document.getElementById("popup").style.display="flex";
+  document.getElementById("nama").innerText=nama;
+  jumlah=1;
+  document.getElementById("qty").innerText=1;
+}
+
+function closePop(){
+  document.getElementById("popup").style.display="none";
+}
+
+function plus(){
+  if(jumlah<50){
+    jumlah++;
+    document.getElementById("qty").innerText=jumlah;
+  }
+}
+
+function minus(){
+  if(jumlah>1){
+    jumlah--;
+    document.getElementById("qty").innerText=jumlah;
+  }
+}
+
+function order(){
+  let text=`Halo selamat datang di Sweet Scoops 🍨
+Saya ingin pesan ${namaProduk} sebanyak ${jumlah}`;
+  window.open("https://wa.me/6281334045133?text="+encodeURIComponent(text));
+}
+</script>
+
+</body>
+</html>
+  
